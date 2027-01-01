@@ -10,8 +10,9 @@ The project focuses on efficient book identification, recursive book counting, a
 
 | Role | Name | Roll Number |
 |---|---|---|
-| Team Member 1 | Mangipudi Haasini | Add roll number |
-| Team Member 2 | Sri Vyshnavi | Add roll number |
+| Team Member 1 | Mangipudi Haasini | 2620030081 |
+| Team Member 2 | Sri Vyshnavi | 2620030114
+|
 
 ## 3. Project Modules
 
